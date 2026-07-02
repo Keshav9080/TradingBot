@@ -1,0 +1,36 @@
+2026-07-02 18:44:00 | INFO     | Request  -> GET https://testnet.binancefuture.com/fapi/v1/ping params={}
+2026-07-02 18:44:01 | INFO     | Response <- 200 {}
+2026-07-02 18:44:01 | INFO     | Request  -> GET https://testnet.binancefuture.com/fapi/v1/time params={}
+2026-07-02 18:44:01 | INFO     | Response <- 200 {"serverTime":1782998039973}
+2026-07-02 18:45:25 | INFO     | Request  -> POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1782998125197, 'recvWindow': 5000, 'signature': '***REDACTED***'}
+2026-07-02 18:45:25 | INFO     | Response <- 401 {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-07-02 18:45:25 | ERROR    | Binance API error: status=401 code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-07-02 18:45:25 | ERROR    | Order rejected by Binance: Invalid API-key, IP, or permissions for action
+2026-07-02 18:48:16 | INFO     | Request  -> POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1782998296245, 'recvWindow': 5000, 'signature': '***REDACTED***'}
+2026-07-02 18:48:16 | INFO     | Response <- 401 {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-07-02 18:48:16 | ERROR    | Binance API error: status=401 code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-07-02 18:48:16 | ERROR    | Order rejected by Binance: Invalid API-key, IP, or permissions for action
+2026-07-02 18:49:49 | INFO     | Request  -> POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1782998389666, 'recvWindow': 5000, 'signature': '***REDACTED***'}
+2026-07-02 18:49:50 | INFO     | Response <- 401 {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-07-02 18:49:50 | ERROR    | Binance API error: status=401 code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-07-02 18:49:50 | ERROR    | Order rejected by Binance: Invalid API-key, IP, or permissions for action
+2026-07-02 18:50:50 | INFO     | Request  -> POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1782998450138, 'recvWindow': 5000, 'signature': '***REDACTED***'}
+2026-07-02 18:50:50 | INFO     | Response <- 401 {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-07-02 18:50:50 | ERROR    | Binance API error: status=401 code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-07-02 18:50:50 | ERROR    | Order rejected by Binance: Invalid API-key, IP, or permissions for action
+2026-07-02 18:54:31 | INFO     | Request  -> GET https://demo-fapi.binance.com/fapi/v1/ping params={}
+2026-07-02 18:54:32 | INFO     | Response <- 200 {}
+2026-07-02 18:54:32 | INFO     | Request  -> GET https://demo-fapi.binance.com/fapi/v1/time params={}
+2026-07-02 18:54:32 | INFO     | Response <- 200 {"serverTime":1782998672141}
+2026-07-02 19:01:31 | INFO     | Request  -> POST https://demo-fapi.binance.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1782999091056, 'recvWindow': 5000, 'signature': '***REDACTED***'}
+2026-07-02 19:01:31 | INFO     | Response <- 401 {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-07-02 19:01:31 | ERROR    | Binance API error: status=401 code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-07-02 19:01:31 | ERROR    | Order rejected by Binance: Invalid API-key, IP, or permissions for action
+2026-07-02 19:05:07 | INFO     | Request  -> POST https://demo-fapi.binance.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1782999307543, 'recvWindow': 5000, 'signature': '***REDACTED***'}
+2026-07-02 19:05:08 | INFO     | Response <- 401 {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-07-02 19:05:08 | ERROR    | Binance API error: status=401 code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-07-02 19:05:08 | ERROR    | Order rejected by Binance: Invalid API-key, IP, or permissions for action
+2026-07-02 19:08:54 | INFO     | Request  -> POST https://demo-fapi.binance.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1782999534063, 'recvWindow': 5000, 'signature': '***REDACTED***'}
+2026-07-02 19:08:54 | INFO     | Response <- 401 {"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-07-02 19:08:54 | ERROR    | Binance API error: status=401 code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-07-02 19:08:54 | ERROR    | Order rejected by Binance: Invalid API-key, IP, or permissions for action
